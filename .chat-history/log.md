@@ -118,3 +118,8 @@
 - user_prompt: "Use this repo: https://github.com/Michael-Stn/fde-challenge.git"
 - assistant_response_summary: "Added the repository link to the README. Checked the remote's state and scanned the files that would be published for secrets. Nothing committed or pushed; asked for approval to publish the project folder."
 - files_affected: "quote-approval-service/README.md"
+---
+- timestamp: "2026-12-22T17:46:11Z"
+- user_prompt: "Open a PR"
+- assistant_response_summary: "Moved the README to the top level and adjusted its paths, created the git repository, and left local settings and private planning notes out. Pushed a first commit with only .gitignore to main, because a PR needs a base branch, and everything else to the quote-approval-service branch. Checked a fresh clone (190 tests, type check, same routing results) and opened https://github.com/Michael-Stn/fde-challenge/pull/1."
+- files_affected: "README.md (moved from quote-approval-service/README.md), .gitignore, quote-approval-service/.env.example"
