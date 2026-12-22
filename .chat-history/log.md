@@ -123,3 +123,13 @@
 - user_prompt: "Open a PR"
 - assistant_response_summary: "Moved the README to the top level and adjusted its paths, created the git repository, and left local settings and private planning notes out. Pushed a first commit with only .gitignore to main, because a PR needs a base branch, and everything else to the quote-approval-service branch. Checked a fresh clone (190 tests, type check, same routing results) and opened https://github.com/Michael-Stn/fde-challenge/pull/1."
 - files_affected: "README.md (moved from quote-approval-service/README.md), .gitignore, quote-approval-service/.env.example"
+---
+- timestamp: "2026-12-22T17:46:18Z"
+- user_prompt: "I need you to run the service and show how it works. So you can execute the HTTP calls and show me the results."
+- assistant_response_summary: "Processed the 10 sample drafts into a temporary database, ran the server at the sample time and showed the HTTP results: GET /health, GET /quotes, one approval (DQ-24101), two approvals and mark-uploaded (DQ-24102), data check plus VP (DQ-24103), duplicate (DQ-24110), reject (DQ-24108), and the 400, 401, 403, 404, 409 and 501 errors. Server stopped; saved data and results unchanged."
+- files_affected: "none"
+---
+- timestamp: "2026-12-22T17:48:46Z"
+- user_prompt: "[Image: required repository paths README.md, .chat-history/, outputs/routing_results.json] This must be the structure of the repository. As for the source code, it could be placed anywhere."
+- assistant_response_summary: "Moved outputs/routing_results.json to the top level and changed process.ts to write there; updated the README. README.md and .chat-history/ were already in place. 190 tests and type check pass, same routing results. PR 1 was already merged, so opened https://github.com/Michael-Stn/fde-challenge/pull/2 from the move-outputs-to-root branch."
+- files_affected: "outputs/routing_results.json (moved from quote-approval-service/outputs/), quote-approval-service/src/process.ts, README.md"
