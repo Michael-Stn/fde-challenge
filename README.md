@@ -13,7 +13,7 @@ You need Node 24+ and Python 3.9+ (for the stock mock). Run every command from `
 ```bash
 cd quote-approval-service
 npm install
-npm run process        # processes the 10 drafts, writes outputs/routing_results.json
+npm run process        # processes the 10 drafts, writes ../outputs/routing_results.json
 npm run start:sample   # starts the API on http://127.0.0.1:3000, at the sample date and time
 npm test               # runs the tests
 npm run typecheck      # optional, prints no errors when everything is fine
@@ -21,7 +21,7 @@ npm run typecheck      # optional, prints no errors when everything is fine
 
 **Process the drafts.** This command starts and stops the stock mock itself. Quotes are saved in `data/quotes.db`, and drafts already there are not evaluated again. For a clean run, use another database: `DB_PATH=data/test.db npm run process`.
 
-**Tests.** They need `data-pack_platform/`, but not the API, the mock or Python. They finish in a few seconds and never touch `data/` or `outputs/`. Every test should pass (the counts grow as tests are added):
+**Tests.** They need `data-pack_platform/`, but not the API, the mock or Python. They finish in a few seconds and never touch `data/` or `../outputs/`. Every test should pass (the counts grow as tests are added):
 
 ```
  Test Files  14 passed (14)

@@ -1,4 +1,4 @@
-/** Processes the sample drafts and writes outputs/routing_results.json. Run with: npm run process */
+/** Processes the sample drafts and writes ../outputs/routing_results.json. Run with: npm run process */
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { createApp, DATA_PACK_DIR, SERVICE_DIR } from "./bootstrap.ts";
@@ -26,8 +26,10 @@ try {
     }
   }
 
-  const outputPath = join(SERVICE_DIR, "outputs/routing_results.json");
-  mkdirSync(join(SERVICE_DIR, "outputs"), { recursive: true });
+  // At the top of the repository, next to the README.
+  const outputDir = join(SERVICE_DIR, "../outputs");
+  const outputPath = join(outputDir, "routing_results.json");
+  mkdirSync(outputDir, { recursive: true });
   writeFileSync(outputPath, JSON.stringify(results, null, 2) + "\n");
 
   console.table(results.map((r) => ({ ...r, specialist_review_flags: r.specialist_review_flags.length })));
