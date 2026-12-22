@@ -1,0 +1,22 @@
+{
+  "timezone": "America/Chicago",
+  "approval": {
+    "specialistMaxDiscountPct": 15,
+    "managerMaxDiscountPct": 25,
+    "managerMinNetTotalUsd": 25000
+  },
+  "review": {
+    "minExtractionConfidence": 0.85,
+    "maxStockAgeHours": 24,
+    "maxExportAgeHours": 36
+  },
+  "duplicates": {
+    "windowHours": 24
+  },
+  "stock": {
+    "timeoutMs": 2000,
+    "maxAttempts": 4,
+    "backoffBaseMs": 250,
+    "maxBackoffMs": 5000
+  }
+}

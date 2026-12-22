@@ -1,0 +1,26 @@
+{
+  "name": "quote-approval-service",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "process": "node --env-file-if-exists=.env src/process.ts",
+    "start": "node src/server.ts",
+    "start:sample": "APP_NOW=${APP_NOW:-2026-10-12T09:30:00-05:00} node src/server.ts",
+    "test": "vitest run",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "csv-parse": "^7.0.3",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.19.5",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
